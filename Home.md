@@ -7,3 +7,5 @@ ALTER USER mtg_admin CREATEDB;
 editer le fichier database.yml
 
 puis 
+
+rake db:test:prepare
