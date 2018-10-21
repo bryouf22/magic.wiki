@@ -10,4 +10,6 @@ editer le fichier database.yml
 
 puis 
 
+https://github.com/rspec/rspec-rails
+
 rake db:test:prepare
