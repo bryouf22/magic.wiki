@@ -11,6 +11,8 @@ editer le fichier database.yml
 
 puis 
 
+rails generate rspec:install
+
 rake db:test:prepare
 
 rspec spec/
